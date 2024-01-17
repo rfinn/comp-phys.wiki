@@ -1,6 +1,9 @@
 Welcome to the comp-phys wiki!
 
-```
+We made this nice function.
+
+
+```python
 def lucky7(test_number):
   """ check if the input number is equal to 7 (and between 1 and 10)  """
   if (test_number > 10):
